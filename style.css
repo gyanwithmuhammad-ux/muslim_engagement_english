@@ -104,7 +104,7 @@ img { max-width: 100%; display: block; }
 .btn-gold {
   color: #fff;
   background: linear-gradient(135deg, #c99a4b, #a97a30);
-  box-shadow: 0 10px 24px -10px rgba(169, 122, 48, .8);
+  
 }
 .btn-outline { color: var(--gold); background: transparent; }
 .btn-outline:hover { background: rgba(185, 138, 62, .1); }
